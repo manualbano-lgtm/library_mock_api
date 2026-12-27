@@ -6,8 +6,6 @@ An OpenAPI-based project documenting a fictional Library Management API, built t
 
 As a **SaaS Technical Writer**, I developed this project as a practical learning exercise to strengthen my understanding of REST APIs and the process of documenting them.
 
-Working with APIs is an important part of SaaS technical writing. Understanding how endpoints, HTTP methods, authentication, request and response schemas, and error codes work helps technical writers create accurate, useful, and developer-friendly documentation.
-
 Rather than focusing exclusively on the writing side, I wanted to explore the technical foundations behind API documentation and gain practical experience working with the OpenAPI Specification.
 
 The project simulates a Library Management API, providing endpoints for managing books and retrieving author information.
